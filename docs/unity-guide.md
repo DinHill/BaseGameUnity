@@ -101,6 +101,9 @@ git config user.email 151120892+DinHill@users.noreply.github.com
 
 - **Git LFS** stores images, audio, models, fonts and native plugins (see `.gitattributes`).
 - **Smart Merge** merges scenes, prefabs and assets by their YAML structure.
+- **Public repos only:** if a push fails with "You must have push access to verify locks", Git LFS is checking
+  file locks without signing in. Turn that check off for the repo:
+  `git config lfs.https://github.com/<owner>/<repo>.git/info/lfs.locksverify false`
 - Keep **Asset Serialization** on **Force Text** and **Version Control** on **Visible Meta Files** (both set).
 
 ## Workflow
